@@ -1,0 +1,17 @@
+{
+  "name": "assignment-5",
+  "version": "1.0.0",
+  "description": "Assignment 5 - Sequelize",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node main.js",
+    "start:dev": "node --watch main.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.14.4",
+    "sequelize": "^6.37.7"
+  }
+}
